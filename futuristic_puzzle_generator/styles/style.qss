@@ -1,0 +1,41 @@
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+QListWidget {
+    background-color: #2a2a2a;
+    border: none;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+QListWidget::item {
+    padding: 10px;
+}
+
+QListWidget::item:selected {
+    background-color: #007bff;
+    color: #ffffff;
+}
+
+QStackedWidget {
+    background-color: #1e1e1e;
+}
+
+QPushButton {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+QPushButton:hover {
+    background-color: #0056b3;
+}
+
+QLabel {
+    color: #ffffff;
+    font-size: 14px;
+}
